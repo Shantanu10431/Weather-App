@@ -1,6 +1,6 @@
 import { generateMockCurrentWeather } from './mockData';
 
-const BASE_URL = 'http://api.weatherstack.com'; // Note: HTTPS requires paid plan usually, HTTP for free/standard
+const BASE_URL = '/api'; // Uses Vite proxy in development to avoid Mixed Content errors
 
 export const getCurrentWeather = async (key, query, units = 'm') => {
     if (!key) throw new Error("API Key is missing");
